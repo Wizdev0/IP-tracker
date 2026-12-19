@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist+Pixel&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&family=Yuyu&display=swap");
+
+.search-input-section {
+  background-image: url("../assets/pattern-bg-desktop.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-box-and-header {
+  margin-top: 30px;
+}
+
+.input-and-btn-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-bar {
+  position: relative;
+  background-color: #fff;
+  border: none;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  outline: none;
+  padding: 20px 10px;
+  z-index: 2000;
+  width: 370px;
+  height: 41px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 30px;
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+}
+
+.search-bar:hover {
+  cursor: pointer;
+}
+
+.search-btn {
+  display: flex;
+  margin: 0 auto;
+  margin-top: 30px;
+  background-color: hsl(0, 0%, 58%);
+  padding: 14px 20px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border: none;
+}
+
+.search-btn:hover {
+  cursor: pointer;
+}
+
+.header-p {
+  text-align: center;
+  display: flex;
+  justify-self: center;
+  color: #fff;
+  font-size: 35px;
+  font-family: "Agrave Pro", sans-serif;
+  font-weight: 700;
+}
+
+.search-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.search-btn span {
+  color: #fff;
+  font-family: "Rubik", sans-serif;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.search-error {
+  color: #fff;
+  background-color: #d93025;
+  padding: 10px 14px;
+  border-radius: 5px;
+  font-family: "Rubik", sans-serif;
+  font-size: 13px;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+  .search-input-section {
+    min-height: 280px;
+  }
+
+  .header-p {
+    font-size: 30px;
+  }
+
+  .search-bar {
+    width: 330px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+  .search-input-section {
+    min-height: 380px;
+    padding: 0 20px;
+    background-image: url("../assets/pattern-bg-mobile.png");
+  }
+
+  .search-box-and-header {
+    width: 100%;
+    margin-top: 25px;
+  }
+
+  .header-p {
+    font-size: 25px;
+    margin-bottom: 25px;
+  }
+
+  .input-and-btn-div {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .search-bar {
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    margin: 0;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .search-btn {
+    flex-shrink: 0;
+    height: 45px;
+    margin: 0;
+    padding: 0 16px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .search-error {
+    max-width: 100%;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+}

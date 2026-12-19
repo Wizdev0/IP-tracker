@@ -1,0 +1,196 @@
+@import url("https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist+Pixel&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&family=Yuyu&display=swap");
+
+.search-output-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.outer {
+  background-color: #ffff;
+  display: flex;
+  align-items: center;
+  margin: -60px 0px 0px 0px;
+  padding: 15px 20px;
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.05),
+    0 1px 3px rgba(0, 0, 0, 0.1);
+  height: 120px;
+  width: clamp(400px, 50%, 800px);
+  border-radius: 10px;
+  font-family: "Rubik", sans-serif;
+  pointer-events: none;
+  position: relative;
+  z-index: 10;
+}
+
+.ip-address-info {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+/* IP ADDRESS */
+
+.ip-address-div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-right: 0.5px solid grey;
+  padding-right: 30px;
+}
+
+.ip-address-head {
+  font-size: 10px;
+  color: grey;
+  font-weight: 500;
+}
+
+.ip-address-fig {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* LOCATION */
+.location-div {
+  font-family: "Rubik", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-right: 0.5px solid grey;
+  padding-right: 30px;
+}
+
+.location-head {
+  font-size: 10px;
+  color: grey;
+  font-weight: 500;
+}
+
+.location-fig {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* TIMEZONE */
+.time-zone-div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-right: 0.5px solid grey;
+  padding-right: 30px;
+}
+
+.time-zone-head {
+  font-size: 10px;
+  color: grey;
+  font-weight: 500;
+}
+
+.time-zone-fig {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* ISP */
+.isp-div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.isp-head {
+  font-size: 10px;
+  color: grey;
+  font-weight: 500;
+}
+
+.isp-fig {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+  .outer {
+    width: 85%;
+    height: auto;
+    min-height: 120px;
+    padding: 20px;
+  }
+
+  .ip-address-info {
+    width: 100%;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .ip-address-div,
+  .location-div,
+  .time-zone-div {
+    padding-right: 15px;
+  }
+
+  .ip-address-fig,
+  .location-fig,
+  .time-zone-fig,
+  .isp-fig {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+  .search-output-section {
+    position: relative;
+    z-index: 10;
+    padding: 0 20px;
+  }
+
+  .outer {
+    width: 70%;
+    min-width: 0;
+    height: auto;
+    margin-top: -30%;
+    padding: 25px 15px;
+    justify-content: center;
+    border-radius: 10px;
+    pointer-events: none;
+  }
+
+  .ip-address-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .ip-address-div,
+  .location-div,
+  .time-zone-div,
+  .isp-div {
+    width: 100%;
+    border-right: none;
+    padding-right: 0;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .ip-address-head,
+  .location-head,
+  .time-zone-head,
+  .isp-head {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .ip-address-fig,
+  .location-fig,
+  .time-zone-fig,
+  .isp-fig {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+}

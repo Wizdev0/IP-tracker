@@ -1,0 +1,84 @@
+.map {
+  width: 100%;
+  height: 500px;
+  z-index: 0;
+  margin-top: -60px;
+}
+
+/* Zoom controls */
+.leaflet-control-zoom {
+  border: none !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2) !important;
+}
+
+.leaflet-control-zoom a {
+  width: 40px !important;
+  height: 40px !important;
+  line-height: 40px !important;
+  background-color: #fff !important;
+  color: #333 !important;
+  border: none !important;
+  font-size: 22px !important;
+  font-weight: 400 !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #f1f3f4 !important;
+  color: #000 !important;
+}
+
+.location-popup {
+  font-family: Arial, sans-serif;
+  min-width: 190px;
+  padding: 5px;
+}
+
+.location-popup h3 {
+  font-size: 16px;
+  margin: 0 0 5px;
+  color: #202124;
+}
+
+.location-popup p {
+  font-size: 12px;
+  color: #5f6368;
+  margin: 5px 0;
+}
+
+.location-popup strong {
+  color: #202124;
+}
+
+.popup-divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 10px 0;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+  .map {
+    height: 450px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+  .map {
+    width: 100%;
+    height: 100vh;
+    margin-top: -35%;
+  }
+
+  .leaflet-control-zoom a {
+    width: 35px !important;
+    height: 35px !important;
+    line-height: 35px !important;
+  }
+
+  .location-popup {
+  display: none;
+  }
+}
