@@ -1,4 +1,4 @@
-const API_KEY = import.meta.env.VITE_IPIFY_API_KEY;
+const API_KEY = import.meta.env.IPIFY_API_KEY;
 
 export const detectSearchType = (value) => {
   const isIP = /^\d{1,3}(\.\d{1,3}){3}$/.test(value);
