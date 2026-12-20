@@ -11,7 +11,7 @@ const customIcon = L.icon({
   popupAnchor: [0, -40],
 });
 
-const CARTO_KEY = import.meta.env.CARTO_API_KEY;
+const CARTO_KEY = import.meta.env.VITE_CARTO_API_KEY;
 
 function ChangeMapView({ position }) {
   const map = useMap();
