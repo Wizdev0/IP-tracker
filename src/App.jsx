@@ -3,7 +3,7 @@ import { getIpData, detectSearchType } from "./api";
 import { SearchInput } from "./Components/SearchInput";
 import { SearchOutput } from "./Components/SearchOutput";
 import { Map } from "./Components/Map";
-
+import { Analytics } from '@vercel/analytics/react';
 
 
 
@@ -74,6 +74,7 @@ function App() {
       <SearchOutput value={text} ipData={ipData} />
 
       <Map ipData={ipData} />
+      <Analytics />
     </>
   );
 }
