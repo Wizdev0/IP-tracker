@@ -161,6 +161,5 @@ I used ChatGPT for the logic and styling of the project, It did most of the work
 - Twitter - [@otutech](https://www.twitter.com/otutech)
 - Email: [otuwewisdom01@gmail.com](mailto:otuwewisdom01@gmail.com)
 
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
 
 
