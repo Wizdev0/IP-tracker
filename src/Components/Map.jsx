@@ -33,6 +33,9 @@ export function Map({ ipData }) {
       center={position}
       zoom={13}
       scrollWheelZoom={false}
+      touchZoom={false}
+      dragging={true}
+      tap={false}
       className="map"
     >
       <ChangeMapView position={position} />
